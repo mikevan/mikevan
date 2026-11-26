@@ -14,6 +14,8 @@ Our work confronts those who profit from violence, ignorance, and division. We b
 
 [Explore my repositories](https://github.com/mikevan?tab=repositories)
 
+[Explore Intellectus](https://github.com/mikevan/Intellectus)
+
 </div>
 
 ![People protected by the Project Revive Solutions shield](assets/prs-mission-shield-v2.png)
@@ -140,6 +142,8 @@ Generate, maintain, and migrate software around the same intent, with the progra
 **Working with Python and TypeScript today.** Additional languages and the broader generation and migration workflow are in development.
 
 **The real value is not the code. It is the model of what we meant to build.**
+
+[Explore Intellectus](https://github.com/mikevan/Intellectus)
 
 ## Vehicle-SLM
 
