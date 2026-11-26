@@ -14,7 +14,7 @@ Our work confronts those who profit from violence, ignorance, and division. We b
 
 [Explore my repositories](https://github.com/mikevan?tab=repositories)
 
-[Explore Intellectus](https://github.com/mikevan/Intellectus)
+[Explore Intellectus](https://mikevan.github.io/Intellectus/)
 
 </div>
 
@@ -143,7 +143,7 @@ Generate, maintain, and migrate software around the same intent, with the progra
 
 **The real value is not the code. It is the model of what we meant to build.**
 
-[Explore Intellectus](https://github.com/mikevan/Intellectus)
+[Explore Intellectus](https://mikevan.github.io/Intellectus/)
 
 ## Vehicle-SLM
 
