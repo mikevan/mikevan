@@ -220,3 +220,6 @@ Nobody has tried to burn me at the stake as a witch or called an exorcist becaus
 
 That is the level of innovation I’m after: technology so far beyond what people expect that using it forces them to reconsider what is possible. A clever demonstration is not enough. The capability has to be real, the code open to inspection, and the result undeniable.
 
+## Intellectus open research
+
+[Explore Intellectus open research and experimental evidence](https://github.com/mikevan/Intellectus/blob/main/ArchitectureRepository/README.md)
